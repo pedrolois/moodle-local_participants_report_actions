@@ -102,6 +102,12 @@ workaround for the export case specifically.
 
 ## Changelog
 
+### 1.0.2
+
+- The release ZIP has an entry for every folder, so *Install plugins >
+  Install plugin from ZIP file* accepts it (it reported a missing
+  `lang/en` folder). No code changes.
+
 ### 1.0.1
 
 - The progress export and the web service only return data for
